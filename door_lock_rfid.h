@@ -1,10 +1,6 @@
 /*
  * ESPhome RC522 RFID plugin with access control
  * 
- * Created on: 17.03.2019
- *
- * Copyright (c) 2019 Jakub Pachciarek. All rights reserved.
- * 
  */
 
 #include "esphome.h"
